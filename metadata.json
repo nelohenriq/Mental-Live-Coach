@@ -1,0 +1,7 @@
+{
+  "name": "Mental Live Coach",
+  "description": "Your personal AI guide for mindfulness, stress reduction, and well-being. Speak naturally and let your AI coach support you.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
